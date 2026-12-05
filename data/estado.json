@@ -1,12 +1,10 @@
 {
-  "actualizado": "2026-12-04T14:52-05:00",
+  "actualizado": "2026-12-05T14:28-05:00",
   "tiendas": {
     "Olímpica": {
-      "encontrados": 19,
+      "encontrados": 20,
       "total": 20,
-      "errores": [
-        "Azúcar blanca: HTTP 500"
-      ],
+      "errores": [],
       "sin_coincidencia": {}
     },
     "Éxito": {
@@ -30,7 +28,7 @@
       "encontrados": 19,
       "total": 20,
       "errores": [
-        "Pan tajado: HTTP 500"
+        "Mantequilla: HTTP 500"
       ],
       "sin_coincidencia": {}
     },
