@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T14:28-05:00",
+  "actualizado": "2026-12-06T14:29-05:00",
   "tiendas": {
     "Olímpica": {
       "encontrados": 20,
@@ -25,11 +25,9 @@
       "sin_coincidencia": {}
     },
     "Jumbo": {
-      "encontrados": 19,
+      "encontrados": 20,
       "total": 20,
-      "errores": [
-        "Mantequilla: HTTP 500"
-      ],
+      "errores": [],
       "sin_coincidencia": {}
     },
     "Metro": {
