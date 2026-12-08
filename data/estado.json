@@ -1,10 +1,12 @@
 {
-  "actualizado": "2026-12-06T14:29-05:00",
+  "actualizado": "2026-12-07T19:44-05:00",
   "tiendas": {
     "Olímpica": {
-      "encontrados": 20,
+      "encontrados": 19,
       "total": 20,
-      "errores": [],
+      "errores": [
+        "Pan tajado: HTTP 500"
+      ],
       "sin_coincidencia": {}
     },
     "Éxito": {
@@ -42,7 +44,7 @@
     "chat_id_secreto": true,
     "chat_detectado": false,
     "mensajes_en_bandeja": null,
-    "enviados": 1,
+    "enviados": 2,
     "errores": []
   }
 }
