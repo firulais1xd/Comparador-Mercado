@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T22:13-05:00",
+  "actualizado": "2026-12-13T21:37-05:00",
   "tiendas": {
     "Olímpica": {
       "encontrados": 20,
@@ -19,72 +19,15 @@
       "sin_coincidencia": {}
     },
     "Carulla": {
-      "encontrados": 2,
+      "encontrados": 20,
       "total": 20,
       "errores": [],
-      "sin_coincidencia": {
-        "Arroz blanco": [],
-        "Aceite vegetal": [
-          "Locion Repelente Natural X 1 Litro, El Jardín De Eva"
-        ],
-        "Azúcar blanca": [],
-        "Leche entera": [],
-        "Huevos": [
-          "Hervidor De Huevos Eléctrico Gallina 7 Huevos",
-          "Organizador Huevos Contenedor Almacenamiento Huevos Hx 516",
-          "Cocinador Hervidor De Huevos Gallina Para 7 Huevos",
-          "Hervidor De Huevos Gallina Olla Electrica Para Cocinar Huevos",
-          "Organizador Huevos Bandeja Almacenamiento Nevera Tapa Negra Huevos",
-          "Hervidor De Huevos Eléctrico Kalley K Hhn Automático 7 Huevos"
-        ],
-        "Café molido": [],
-        "Spaghetti": [],
-        "Lentejas": [
-          "Semillas Germinados Lenteja Ver",
-          "Superficie Inestable Negro Cojín Tipo Lenteja Movifit",
-          "Superficie Inestable Morada Cojín Tipo Lenteja MoviFit",
-          "Bell Franz Cera Miel Depilatoria 500 G",
-          "Bell Franz Cera Miel Depilatoria Aloe 500 G",
-          "Vitamina C Nutra C Naranja 1.1 Lb 500 G"
-        ],
-        "Fríjol rojo": [],
-        "Harina de maíz precocida": [],
-        "Atún en lata": [],
-        "Panela": [],
-        "Queso costeño": [],
-        "Pan tajado": [],
-        "Sal": [
-          "Triturador De Sal Y Pimienta",
-          "Lehit Shampoo Sin Sal Cerveza",
-          "Lehit Shampoo Sin Sal Kids",
-          "Lehit Shampoo Sin Sal Queratina",
-          "Shampoo Sin Sal Con Coco",
-          "Shampoo Sin Sal Con Leche"
-        ],
-        "Papel higiénico": [
-          "Dispensador De Papel Higiénico Acero Inoxidable",
-          "Combo: Dispensador Papel Higiénico Dispensador Toallas Papel",
-          "Dispensandador Papel Higiénico Jumbo Institutional Blanco",
-          "Combo: Dispensador Toallas Papel + Dispensador Papel Higiénico",
-          "Dispensador Blanco Papel Higiénico Uso Comercial Cierre De Seguridad",
-          "Dispensador Negro De Papel Higiénico Uso Comercial Cierre De Seguridad"
-        ],
-        "Detergente en polvo": [],
-        "Crema dental": [
-          "Crema Dental De Turmalina",
-          "Crema Dental Natural Gaia 120G",
-          "Soporte Esterilizador Cepillos + Dispensador De Crema Dental",
-          "Dispensador De Crema Dental Con Esterilizador Para Cepillos",
-          "Soporte Genérico Esterilizador De Cepillos Dental + Dispensador Crema Dental"
-        ]
-      }
+      "sin_coincidencia": {}
     },
     "Jumbo": {
-      "encontrados": 19,
+      "encontrados": 20,
       "total": 20,
-      "errores": [
-        "Sal: HTTP 500"
-      ],
+      "errores": [],
       "sin_coincidencia": {}
     },
     "Metro": {
