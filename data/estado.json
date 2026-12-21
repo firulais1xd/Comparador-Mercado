@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:17-05:00",
+  "actualizado": "2026-12-21T15:24-05:00",
   "tiendas": {
     "Olímpica": {
       "encontrados": 20,
@@ -25,9 +25,11 @@
       "sin_coincidencia": {}
     },
     "Jumbo": {
-      "encontrados": 20,
+      "encontrados": 19,
       "total": 20,
-      "errores": [],
+      "errores": [
+        "Lentejas: HTTP 500"
+      ],
       "sin_coincidencia": {}
     },
     "Metro": {
@@ -42,7 +44,7 @@
     "chat_id_secreto": true,
     "chat_detectado": false,
     "mensajes_en_bandeja": null,
-    "enviados": 1,
+    "enviados": 2,
     "errores": []
   }
 }
