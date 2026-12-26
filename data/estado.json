@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T12:54-05:00",
+  "actualizado": "2026-12-26T11:57-05:00",
   "tiendas": {
     "Olímpica": {
       "encontrados": 20,
@@ -19,15 +19,22 @@
       "sin_coincidencia": {}
     },
     "Carulla": {
-      "encontrados": 20,
+      "encontrados": 0,
       "total": 20,
-      "errores": [],
+      "errores": [
+        "Arroz blanco: HTTP 403",
+        "Aceite vegetal: HTTP 403",
+        "Azúcar blanca: HTTP 403",
+        "(se omiten los demás productos de esta tienda)"
+      ],
       "sin_coincidencia": {}
     },
     "Jumbo": {
-      "encontrados": 20,
+      "encontrados": 19,
       "total": 20,
-      "errores": [],
+      "errores": [
+        "Arroz blanco: HTTP 500"
+      ],
       "sin_coincidencia": {}
     },
     "Metro": {
